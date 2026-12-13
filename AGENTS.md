@@ -16,8 +16,9 @@ go test -v ./...
 go build -o /dev/null ./cmd/local-persist
 ```
 
-`make test`, `make build` and `make binaries` (linux amd64 and arm64) wrap the same
-steps.
+`make test` wraps the first two. `make build` writes `bin/local-persist`; create `bin/`
+first on a fresh checkout. Do not run `make binaries` or `make clean`: both run a
+recursive force delete of `bin/`, which is forbidden here.
 
 ## Code rules
 
@@ -38,7 +39,8 @@ steps.
 
 - Put a private address, login, personal name or internal note in any file: this
   repository is public.
-- Report a security problem in a public issue; follow `SECURITY.md`.
+- Open a public issue for a security problem. Report it privately, as `SECURITY.md`
+  describes.
 
 ## Forbidden outright
 
